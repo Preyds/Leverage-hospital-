@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leverage Hospital | Care You Can Trust</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Lato:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #00796b; /* Medical Teal */
+            --secondary: #e0f2f1;
+            --accent: #ff5722; /* Emergency/Action color */
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { font-family: 'Roboto', sans-serif; color: var(--text-dark); line-height: 1.6; }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(0,121,107,0.8), rgba(0,121,107,0.8)), 
+                        url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80');
+            background-size: cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .hero-content h1 { font-family: 'Lato', sans-serif; font-size: 3rem; margin-bottom: 10px; }
+
+        /* Appointment Form */
+        .booking-section { padding: 50px 20px; background: var(--secondary); }
+        .booking-container {
+            max-width: 800px;
+            margin: -100px auto 0;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        form { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; }
+        .full-width { grid-column: span 2; }
+        .submit-btn { background: var(--primary); color: white; border: none; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .submit-btn:hover { background: #004d40; }
+
+        /* Services */
+        .services { padding: 80px 20px; text-align: center; }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .service-card { padding: 30px; background: var(--white); border-bottom: 5px solid var(--primary); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .service-card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 15px; }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        @media (max-width: 600px) {
+            form { grid-template-columns: 1fr; }
+            .full-width { grid-column: span 1; }
+            .hero-content h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span><i class="fas fa-clock"></i> Open 24 Hours</span>
+        <span><i class="fas fa-phone"></i> 0806 087 7154</span>
+    </div>
+
+    <header>
+        <div class="hero-content">
+            <h1>Leverage Hospital</h1>
+            <p>Quality Healthcare for Every Stage of Life</p>
+        </div>
+    </header>
+
+    <section class="booking-section">
+        <div class="booking-container">
+            <h2 style="margin-bottom: 20px; text-align: center; color: var(--primary);">Book an Appointment</h2>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="date" required>
+                <select required>
+                    <option value="">Select Service</option>
+                    <option value="General Consultation">General Consultation</option>
+                    <option value="Maternity/Birth">Maternity & Birth</option>
+                    <option value="Surgical Services">Surgical Services</option>
+                    <option value="Emergency Care">Emergency Care</option>
+                </select>
+                <textarea class="full-width" placeholder="Tell us more about your needs..." rows="3"></textarea>
+                <button type="submit" class="submit-btn full-width">SECURE MY APPOINTMENT</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Expert Medical Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="fas fa-baby"></i>
+                <h3>Maternity Care</h3>
+                <p>Comprehensive prenatal and postnatal support for mother and child.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-heartbeat"></i>
+                <h3>General Surgery</h3>
+                <p>Safe and modern surgical procedures handled by experienced professionals.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-user-md"></i>
+                <h3>General Medicine</h3>
+                <p>Expert diagnosis and treatment for a wide range of health conditions.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--primary); color: white; padding: 40px 20px; text-align: center;">
+        <p>101 Iyana Isashi Rd, Ojo, Lagos</p>
+        <p>&copy; 2026 Leverage Hospital. Your health, our priority.</p>
+    </footer>
+
+    <a href="https://wa.me/2348060877154?text=Hello%2C%20I%20have%20an%20emergency%2Fmedical%20inquiry" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
